@@ -1,0 +1,14 @@
+# Godot 4.8 generated cache (track .import and .uid sidecar metadata in Git)
+.godot/
+
+# Encrypted credentials and local auth state
+*.enc
+antigravity_ultra_settings.cfg
+
+# Python bytecode from test harness
+__pycache__/
+*.pyc
+
+# OS metadata
+.DS_Store
+Thumbs.db
